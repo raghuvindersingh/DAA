@@ -1,0 +1,9 @@
+build/
+build-core/
+dist/
+*.user
+*.obj
+*.o
+*.exe
+*.dll
+*.log
