@@ -132,3 +132,5 @@ c++ -std=c++17 -O2 -Iinclude src/algorithms.cpp src/engine.cpp tests/test_core.c
 ```
 
 **License:** Educational project sample. Observe Qt's applicable license for distribution.
+# DAA_CLASS_QUESTIONS
+BY Raghuvinder Singh
