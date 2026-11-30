@@ -1,2 +1,0 @@
-C:\Qt\Tools\mingw1310_64\bin\ar.exe qc librestaurant_core.a CMakeFiles/restaurant_core.dir/restaurant_core_autogen/mocs_compilation.cpp.obj CMakeFiles/restaurant_core.dir/src/algorithms.cpp.obj CMakeFiles/restaurant_core.dir/src/engine.cpp.obj
-C:\Qt\Tools\mingw1310_64\bin\ranlib.exe librestaurant_core.a
